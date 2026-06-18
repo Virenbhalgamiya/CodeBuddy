@@ -251,13 +251,6 @@ This project is licensed under the MIT License.
 - [Groq](https://groq.com/) for LLM integration
 - [Lucide](https://lucide.dev/) for icons
 
-## 📞 Support
-
-For support and questions:
-- Create an issue on GitHub
-- Check the troubleshooting section
-- Review the documentation
-
 ---
 
 **Happy Coding! 🚀** 
