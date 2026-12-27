@@ -1,6 +1,6 @@
 # Virtual Teaching Assistant
 
-A comprehensive full-stack web application that provides an interactive learning environment for programming with AI-powered assistance.
+A full-stack web application that helps beginners learn programming with AI-powered guidance. When it answers questions or explains errors, the assistant is instructed to give concepts and reasoning instead of ready-made code.
 
 ## 🚀 Features
 
@@ -13,12 +13,12 @@ A comprehensive full-stack web application that provides an interactive learning
 ### 📦 Result Box
 - **Output Display**: Shows code execution results
 - **Error Handling**: Displays detailed error messages
-- **Solve Error**: AI-powered error explanation and solutions
+- **Solve Error**: Explains what went wrong and how to think about fixing it
 - **Real-time Feedback**: Immediate execution status
 
 ### 💬 Question Box
 - **Conceptual Questions**: Ask about programming concepts
-- **AI Responses**: Get instant answers from LLM
+- **AI Responses**: Conceptual guidance from the LLM, not ready-made code
 - **Example Questions**: Pre-built question templates
 - **Conversation History**: Track your learning progress
 
@@ -30,8 +30,8 @@ A comprehensive full-stack web application that provides an interactive learning
 
 ### 🤖 LLM Integration
 - **Groq API Integration**: Powered by LLaMA 3 70B model
-- **Error Analysis**: Explains errors and provides solutions
-- **Conceptual Help**: Answers programming questions
+- **Error Analysis**: Explains errors and gives debugging guidance
+- **Conceptual Help**: Explains the ideas behind programming questions
 - **Live Explanations**: Real-time keyword explanations
 
 ## 🛠️ Tech Stack
@@ -155,7 +155,7 @@ The application supports three programming languages:
 2. Write or paste your code
 3. Click "Run Code" to execute
 4. View results in the Result Box
-5. Use "Solve Error" for AI-powered error explanations
+5. Use "Solve Error" for an explanation of the error and debugging guidance
 
 ### Live Code Analysis
 1. Type code in the editor
@@ -166,7 +166,7 @@ The application supports three programming languages:
 ### Ask Questions Tab
 1. Type your programming question
 2. Click "Ask Question" or use example questions
-3. Get instant AI-powered answers
+3. Get conceptual guidance and follow-up questions
 4. View conversation history
 
 ## 🔒 Security Features
